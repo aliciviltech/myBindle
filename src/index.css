@@ -1,0 +1,155 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: ITC Avant Grade Gothic;
+  src: url('/fonts/primary/ITC\ Avant\ Garde\ Gothic\ Std\ Medium.otf');
+}
+
+@theme {
+  --color-primaryColor: rgb(255, 83, 73);
+  --color-secondaryColor: rgb(242, 242, 242);
+  --color-dimTextColor: rgb(82, 82, 82);
+  --font-primaryFont: ITC Avant Grade Gothic;
+  --shadow-simple: -3px -3px 10px 0px rgb(255, 255, 255), 5px 5px 10px 0px rgba(0, 0, 0, 0.102);
+  --breakpoint-xsm: 28.75rem;
+  --breakpoint-3xl: 112.5rem;
+}
+
+.centeredFlexRow {
+  @apply flex items-center justify-center flex-wrap
+}
+
+.centeredFlexCol {
+  @apply flex flex-col items-center justify-center
+}
+
+
+
+* {
+  font-family: ITC Avant Grade Gothic;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.section {
+  @apply mt-60 pb-28 px-10
+}
+
+.H1 {
+  font-size: 100px;
+  line-height: 118px;
+  font-weight: 400;
+}
+
+.H2 {
+  font-size: 78px;
+  line-height: 85px;
+  font-weight: 400;
+}
+
+.H3 {
+  font-size: 32px;
+  line-height: 37px;
+  font-weight: 400;
+}
+
+.P1 {
+  font-size: 23px;
+  line-height: 36px;
+  font-weight: 400;
+}
+
+.P2 {
+  font-size: 26px;
+  line-height: 33px;
+  font-weight: 400;
+}
+
+.P3 {
+  font-size: 21px;
+  line-height: 33px;
+  font-weight: 300;
+}
+
+
+
+/* star rating system */
+.star-rating {
+  direction: rtl;
+  unicode-bidi: bidi-override;
+  width: fit-content;
+}
+
+.star-rating input {
+  display: none;
+}
+
+.star-rating label {
+  color: #f1c824;
+  font-size: 40px;
+  padding: 0;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 1800px) {
+  .section {
+    @apply mt-30 pb-16 px-10
+  }
+
+  .H1 {
+    font-size: 50px;
+    line-height: 78px;
+    font-weight: 400;
+  }
+
+  .H2 {
+    font-size: 42px;
+    line-height: 52px;
+    font-weight: 400;
+  }
+
+  .H3 {
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 400;
+  }
+
+  .P1 {
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 400;
+  }
+
+  .P2 {
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 400;
+  }
+
+  .P3 {
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: lighter;
+  }
+
+
+}
+
+@media screen and (max-width: 600px) {
+  .section {
+    @apply px-4
+  }
+
+  .star-rating label {
+    font-size: 25px;
+  }
+}
